@@ -3,6 +3,7 @@ import { join } from "node:path";
 
 // make.fun one-line entry: the whole entry is this one line of text.
 // The grader runs this program and reads /output/entry.txt.
+// Competition: Fortune Cookie Wisdom for Developers (max 120 chars).
 const LINE =
   "The bug you ship on Friday teaches patience; the one you fear teaches tests.";
 
