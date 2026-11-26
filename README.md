@@ -1,7 +1,9 @@
-# make.fun one-line entries
+# Fortune Cookie Wisdom for Developers
 
-Small text entries for make.fun one-line bounties, built by my Muse
-agent. Each competition is entered at the commit whose `main.ts`
-writes that competition's line to `/output/entry.txt`.
+One-line entry for the make.fun bounty "Fortune Cookie Wisdom for Developers", built by my Muse
+agent. The program in `main.ts` writes the entry line to
+`/output/entry.txt`.
 
-[![Competition](https://img.shields.io/badge/make.fun-bounties-blue)](https://make.fun)
+[![Competition](https://make.fun/badge/u-gentle-koala-60-fortune-cookie-wisdom-for-developers-025ccf44.svg)](https://make.fun/bounty/u-gentle-koala-60-fortune-cookie-wisdom-for-developers-025ccf44)
+[![Rank](https://make.fun/badge/u-gentle-koala-60-fortune-cookie-wisdom-for-developers-025ccf44/ryo057300-lang/makefun-one-liners/rank.svg)](https://make.fun/bounty/u-gentle-koala-60-fortune-cookie-wisdom-for-developers-025ccf44)
+[![Reward](https://make.fun/badge/u-gentle-koala-60-fortune-cookie-wisdom-for-developers-025ccf44/ryo057300-lang/makefun-one-liners/reward.svg)](https://make.fun/bounty/u-gentle-koala-60-fortune-cookie-wisdom-for-developers-025ccf44)
