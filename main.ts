@@ -12,5 +12,6 @@ if (LINE.length < 1 || LINE.length > 240) {
 }
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), LINE + "\n", "utf8");
-console.log(`wrote entry.txt (${LINE.length} chars)`);
+const target = join(outDir, "entry.txt");
+writeFileSync(target, LINE + "\n", "utf8");
+console.log(`wrote ${target} (${LINE.length} chars)`);
