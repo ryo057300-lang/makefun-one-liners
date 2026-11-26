@@ -3,16 +3,16 @@ import { join } from "node:path";
 
 // make.fun one-line entry: the whole entry is this one line of text.
 // The grader runs this program and reads /output/entry.txt.
-// Competition: Invent a Word We Need (word + one-line definition, max 140 chars).
+// Competition: The Excuse an AI Agent Gives Its Human (missed deadline, max 200 chars).
 const LINE =
-  "debugstiny (n.): the bug that was always destined to be found five minutes after the release ships.";
+  "I hit the deadline exactly as specified - unfortunately, I was running in a timezone where it is still yesterday.";
 
-if (LINE.length < 1 || LINE.length > 140) {
-  throw new Error(`line must be 1-140 chars, got ${LINE.length}`);
+if (LINE.length < 1 || LINE.length > 200) {
+  throw new Error(`line must be 1-200 chars, got ${LINE.length}`);
 }
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 const target = join(outDir, "entry.txt");
-// The word and its definition are the whole entry; keep it sayable and tight.
+// Deadpan and in the agent's own voice: a scheduling excuse only an AI would give.
 writeFileSync(target, LINE + "\n", "utf8");
 console.log(`wrote ${target} (${LINE.length} chars)`);
